@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#000000">
+
+    <com.example.cableconnect.GolfView
+        android:id="@+id/golfView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#1a237e">
+
+        <TextView
+            android:id="@+id/turnText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your turn"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You: 0 | Friend: 0"
+            android:textColor="#ffeb3b"
+            android:textSize="14sp"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnNextMap"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:text="Next Map"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#ff9800" />
+
+        <Button
+            android:id="@+id/btnBackGolf"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:text="Exit"
+            android:backgroundTint="#f44336" />
+    </LinearLayout>
+</LinearLayout>

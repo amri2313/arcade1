@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#1a1a1a">
+
+    <com.example.cableconnect.PoolView
+        android:id="@+id/poolView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="140dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#2c2c2c">
+
+        <TextView
+            android:id="@+id/poolTurnText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your turn"
+            android:textColor="#ffffff"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/poolScoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You: 0 | Friend: 0"
+            android:textColor="#ffeb3b"
+            android:textSize="13sp"
+            android:layout_marginTop="8dp"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Power"
+            android:textColor="#ffffff"
+            android:layout_marginTop="20dp" />
+
+        <SeekBar
+            android:id="@+id/powerBar"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnBackPool"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:text="Exit"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#f44336" />
+    </LinearLayout>
+</LinearLayout>

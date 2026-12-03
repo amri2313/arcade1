@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1a237e">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Player 1 turn"
+        android:textSize="20sp"
+        android:textColor="#ffffff"
+        android:gravity="center"
+        android:padding="10dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:layout_gravity="center"
+        android:padding="10dp">
+
+        <Button android:id="@+id/btn0" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn1" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn2" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn3" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn4" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn5" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn6" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn7" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+        <Button android:id="@+id/btn8" android:layout_width="80dp" android:layout_height="80dp" android:textSize="30sp" />
+    </GridLayout>
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="New Game"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#ff5252" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Offline 2-player game. No internet needed. Connect phones with USB-C cable to share the APK, then take turns or pass the phone."
+        android:textColor="#bbdefb"
+        android:padding="10dp"
+        android:textSize="14sp" />
+</LinearLayout>

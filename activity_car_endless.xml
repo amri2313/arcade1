@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#1b5e20">
+
+    <!-- Game area -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#263238">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚗 Your Car (bottom)\n👻 Friend Ghost Car\n\nCars coming from the front →\nDodge with buttons!"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- 4 buttons -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="10dp">
+
+        <Button android:layout_width="80dp" android:layout_height="50dp" android:text="↑" android:textSize="20sp" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:layout_width="70dp" android:layout_height="50dp" android:text="←" />
+            <Button android:layout_width="70dp" android:layout_height="50dp" android:text="→" />
+        </LinearLayout>
+        <Button android:layout_width="80dp" android:layout_height="50dp" android:text="↓" android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnBackCar"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:text="Exit"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#f44336" />
+    </LinearLayout>
+</LinearLayout>

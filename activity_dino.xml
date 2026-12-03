@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#212121"
+    android:padding="16dp">
+
+    <!-- Game area left -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Score: 0"
+            android:textSize="24sp"
+            android:textColor="#ffffff" />
+
+        <TextView
+            android:id="@+id/highscoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Highscore: 0"
+            android:textSize="18sp"
+            android:textColor="#ffeb3b"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🦖 DINO RUNNING →\n(tap jump to avoid crash)"
+            android:textSize="22sp"
+            android:textColor="#4caf50"
+            android:gravity="center"
+            android:layout_marginTop="40dp" />
+    </LinearLayout>
+
+    <!-- Controls right -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/jumpButton"
+            android:layout_width="140dp"
+            android:layout_height="80dp"
+            android:text="JUMP"
+            android:textSize="20sp"
+            android:backgroundTint="#4caf50" />
+
+        <Button
+            android:id="@+id/backDino"
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:text="Exit"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#f44336" />
+    </LinearLayout>
+</LinearLayout>

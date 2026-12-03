@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1565c0"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose Map / Game"
+        android:textSize="28sp"
+        android:textColor="#ffffff"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnTicTacToe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tic-Tac-Toe"
+        android:textSize="20sp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#4caf50" />
+
+    <Button
+        android:id="@+id/btnDino"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dino Runner (with friend)"
+        android:textSize="20sp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#ff9800" />
+
+    <Button
+        android:id="@+id/btnGolf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mini Golf (own balls)"
+        android:textSize="20sp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#4caf50" />
+
+    <Button
+        android:id="@+id/btnCarEndless"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Car Endless (4 buttons + ghost)"
+        android:textSize="18sp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#e91e63" />
+
+    <Button
+        android:id="@+id/btnCarTrack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Car Track Race (5 maps + powerups)"
+        android:textSize="18sp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#9c27b0" />
+
+    <Button
+        android:id="@+id/btnPool"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="8-Ball Pool (drag arrow + physics)"
+        android:textSize="18sp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#00897b" />
+
+    <Button
+        android:id="@+id/btnArcheryVs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Archery vs Friend (1:30 timer)"
+        android:textSize="16sp"
+        android:layout_margin="8dp"
+        android:backgroundTint="#f57c00" />
+
+    <Button
+        android:id="@+id/btnArcheryDino"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Archery Dino Mode"
+        android:textSize="16sp"
+        android:layout_margin="8dp"
+        android:backgroundTint="#388e3c" />
+
+    <Button
+        android:id="@+id/btnBackMaps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Lobby"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#f44336" />
+</LinearLayout>

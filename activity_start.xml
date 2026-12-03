@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#1a237e">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cable Connect Game"
+        android:textSize="28sp"
+        android:textColor="#ffffff"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter your name"
+        android:textSize="18sp"
+        android:textColor="#bbdefb"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/nameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Your name"
+        android:textColor="#ffffff"
+        android:textColorHint="#90caf9"
+        android:backgroundTint="#ffffff"
+        android:padding="12dp"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/hostButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Host a Game"
+        android:textSize="18sp"
+        android:layout_marginBottom="15dp"
+        android:backgroundTint="#4caf50" />
+
+    <Button
+        android:id="@+id/joinButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Join a Game"
+        android:textSize="18sp"
+        android:backgroundTint="#ff9800" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Offline game. Use USB-C cable to share the app with your friend. Take turns or pass the phone."
+        android:textColor="#90caf9"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="40dp" />
+</LinearLayout>

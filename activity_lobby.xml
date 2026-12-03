@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#0d47a1"
+    android:padding="16dp">
+
+    <!-- Left side with stickmen -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <com.example.cableconnect.StickmanView
+            android:id="@+id/myStickman"
+            android:layout_width="150dp"
+            android:layout_height="180dp"
+            android:layout_marginBottom="20dp" />
+
+        <com.example.cableconnect.StickmanView
+            android:id="@+id/friendStickman"
+            android:layout_width="150dp"
+            android:layout_height="180dp" />
+
+        <Button
+            android:id="@+id/cosmeticsButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cosmetics"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#9c27b0" />
+    </LinearLayout>
+
+    <!-- Right side controls -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:padding="10dp">
+
+        <Button
+            android:id="@+id/mapsButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Maps"
+            android:layout_marginBottom="15dp"
+            android:backgroundTint="#ff9800" />
+
+        <Button
+            android:id="@+id/playButton"
+            android:layout_width="140dp"
+            android:layout_height="70dp"
+            android:text="PLAY"
+            android:textSize="20sp"
+            android:backgroundTint="#4caf50" />
+    </LinearLayout>
+</LinearLayout>

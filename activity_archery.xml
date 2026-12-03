@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#000000">
+
+    <com.example.cableconnect.ArcheryView
+        android:id="@+id/archeryView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="130dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="8dp"
+        android:background="#1a237e">
+
+        <TextView
+            android:id="@+id/archeryTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1:30"
+            android:textColor="#ffffff"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/archeryScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You: 0 | Friend: 0"
+            android:textColor="#ffeb3b"
+            android:textSize="13sp"
+            android:layout_marginTop="12dp"
+            android:gravity="center" />
+
+        <Button
+            android:id="@+id/btnBackArchery"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:text="Exit"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#f44336" />
+    </LinearLayout>
+</LinearLayout>

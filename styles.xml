@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cable Connect Game</string>
+    <style name="AppTheme" parent="android:Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">#1a237e</item>
+        <item name="android:colorPrimaryDark">#000051</item>
+        <item name="android:colorAccent">#ff5252</item>
+    </style>
+</resources>

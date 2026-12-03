@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#4a148c">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cosmetics"
+        android:textSize="24sp"
+        android:textColor="#ffffff"
+        android:gravity="center"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clothes"
+        android:textSize="18sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="10dp" />
+
+    <Button android:id="@+id/btnHats" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Hats" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnShirts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Shirts" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnLeggings" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Leggings" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnBoots" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Boots" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnGloves" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gloves" android:layout_margin="5dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dino Zone"
+        android:textSize="18sp"
+        android:textColor="#ffeb3b"
+        android:layout_marginTop="20dp" />
+
+    <Button android:id="@+id/btnDinoGreen" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dino Color: Green" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnDinoRed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dino Color: Red" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnDinoBlue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dino Color: Blue" android:layout_margin="5dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Golf Club"
+        android:textSize="18sp"
+        android:textColor="#ffeb3b"
+        android:layout_marginTop="20dp" />
+
+    <Button android:id="@+id/btnClubWhite" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Club Color: White" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnClubRed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Club Color: Red" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnClubBlue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Club Color: Blue" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnClubSmall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Club Size: Small" android:layout_margin="5dp" />
+    <Button android:id="@+id/btnClubLarge" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Club Size: Large" android:layout_margin="5dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Club Stickers"
+        android:textSize="16sp"
+        android:textColor="#ffeb3b"
+        android:layout_marginTop="15dp" />
+
+    <Button android:id="@+id/btnStickerNone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sticker: None" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnStickerStar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sticker: Star ⭐" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnStickerHeart" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sticker: Heart ❤️" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnStickerSmile" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sticker: Smile 😊" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnStickerFire" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sticker: Fire 🔥" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnStickerBall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sticker: Ball ⚽" android:layout_margin="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Car Customization"
+        android:textSize="18sp"
+        android:textColor="#ffeb3b"
+        android:layout_marginTop="20dp" />
+
+    <Button android:id="@+id/btnCarRed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Color: Red" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarBlue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Color: Blue" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarGreen" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Color: Green" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarYellow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Color: Yellow" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarBlack" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Color: Black" android:layout_margin="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Car Stickers"
+        android:textSize="16sp"
+        android:textColor="#ffeb3b"
+        android:layout_marginTop="10dp" />
+
+    <Button android:id="@+id/btnCarStickerNone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Sticker: None" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarStickerFlame" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Sticker: Flame 🔥" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarStickerStar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Sticker: Star ⭐" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarStickerSkull" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Sticker: Skull 💀" android:layout_margin="4dp" />
+    <Button android:id="@+id/btnCarStickerLightning" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Car Sticker: Lightning ⚡" android:layout_margin="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="8-Ball Pool"
+        android:textSize="18sp"
+        android:textColor="#ffeb3b"
+        android:layout_marginTop="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Stick Color"
+        android:textSize="15sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="8dp" />
+
+    <Button android:id="@+id/btnPoolStickBrown" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Stick: Brown" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickBlack" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Stick: Black" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickRed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Stick: Red" android:layout_margin="3dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cue Ball Color"
+        android:textSize="15sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="8dp" />
+
+    <Button android:id="@+id/btnCueWhite" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cue: White" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnCueYellow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cue: Yellow" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnCueBlue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cue: Blue" android:layout_margin="3dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Stick Stickers (6)"
+        android:textSize="15sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="8dp" />
+
+    <Button android:id="@+id/btnPoolStickerNone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="None" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickerStar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Star ⭐" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickerHeart" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Heart ❤️" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickerSmile" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Smile 😊" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickerFire" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fire 🔥" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickerSkull" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Skull 💀" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnPoolStickerBall" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ball 🎱" android:layout_margin="3dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Archery"
+        android:textSize="18sp"
+        android:textColor="#ffeb3b"
+        android:layout_marginTop="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Arrow / Bow Colors (mixed)"
+        android:textSize="14sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="6dp" />
+
+    <Button android:id="@+id/btnArcheryTiger" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tiger Fur" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryZebra" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Zebra" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryCamo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Camo" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryGold" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gold" android:layout_margin="3dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bow Stickers (7)"
+        android:textSize="14sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="8dp" />
+
+    <Button android:id="@+id/btnArcheryStickerNone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="None" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryStickerTiger" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tiger 🐯" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryStickerFire" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fire 🔥" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryStickerSkull" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Skull 💀" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryStickerHeart" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Heart ❤️" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryStickerSmile" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Smile 😊" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnArcheryStickerTarget" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Target 🎯" android:layout_margin="3dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Feathers (5)"
+        android:textSize="14sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="8dp" />
+
+    <Button android:id="@+id/btnFeatherRed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Red" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnFeatherBlue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blue" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnFeatherGreen" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Green" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnFeatherYellow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Yellow" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnFeatherBlack" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Black" android:layout_margin="3dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sack Colors (5)"
+        android:textSize="14sp"
+        android:textColor="#bbdefb"
+        android:layout_marginTop="8dp" />
+
+    <Button android:id="@+id/btnSackBrown" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Brown" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnSackBlack" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Black" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnSackGreen" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Green" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnSackRed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Red" android:layout_margin="3dp" />
+    <Button android:id="@+id/btnSackBlue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Blue" android:layout_margin="3dp" />
+
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Lobby"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#f44336" />
+</LinearLayout>
